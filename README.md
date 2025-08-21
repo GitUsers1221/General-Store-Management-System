@@ -35,8 +35,8 @@ python src/main.py
 
 📂 Project Structure
 general-store-management/
-│── schema.sql        # Python Code
-│── data.sql          # MySql Database
+│── PROJECT.py        # Python Code
+│── shop.sql          # MySql Database
 │── README.md         # Documentation
 
 🛠️ Tech Stack
