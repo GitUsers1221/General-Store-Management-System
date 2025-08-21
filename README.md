@@ -22,7 +22,6 @@ git clone https://github.com/yourusername/general-store-management.git
 cd general-store-management
 
 2. Install Dependencies
-pip install -r requirements.txt
 
 3. Set Up the Database
 
