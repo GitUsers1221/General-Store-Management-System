@@ -33,11 +33,12 @@ mysql -u root -p < schema.sql
 python src/main.py
 
 📂 Project Structure
+``` plaintext
 general-store-management/
 │── PROJECT.py        # Python Code
 │── shop.sql          # MySql Database
 │── README.md         # Documentation
-
+```
 🛠️ Tech Stack
 
 Python – Application logic
